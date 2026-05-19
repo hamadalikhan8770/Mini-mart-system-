@@ -1,0 +1,40 @@
+{
+  "app": {
+    "name": "Mini-Mart Management System",
+    "version": "1.0.0",
+    "author": "Your Name",
+    "description": "Complete POS and Inventory Management System"
+  },
+  "server": {
+    "port": 3000,
+    "host": "localhost",
+    "environment": "development"
+  },
+  "features": {
+    "barcodeScannerEnabled": true,
+    "offlineMode": true,
+    "autoBackup": false,
+    "debugMode": false
+  },
+  "storage": {
+    "engine": "localStorage",
+    "maxItems": 10000,
+    "clearOldTransactions": false,
+    "daysToKeep": 365
+  },
+  "currency": {
+    "symbol": "$",
+    "code": "USD",
+    "decimalPlaces": 2
+  },
+  "datetime": {
+    "format": "en-US",
+    "timeFormat": "12h"
+  },
+  "business": {
+    "businessName": "Mini-Mart",
+    "taxRate": 0,
+    "discountAllowed": true,
+    "lowStockWarning": true
+  }
+}
