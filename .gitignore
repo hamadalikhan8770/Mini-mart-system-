@@ -41,3 +41,5 @@ temp/
 # Local data (optional - uncomment if you want to ignore local backups)
 # backups/
 # *.backup.json
+
+artifacts/
